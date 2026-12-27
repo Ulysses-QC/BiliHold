@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>BiliHold · 长按倍速</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="settings.js" defer></script>
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <header>
+    <img src="icon48.png" alt="" width="38" height="38">
+    <div><b>BiliHold</b><h1>长按倍速</h1></div>
+    <input id="enabled" type="checkbox" role="switch" aria-label="启用长按倍速">
+  </header>
+  <main>
+    <fieldset id="panel">
+      <section>
+        <label for="pointer">长按视频画面</label>
+        <input type="checkbox" role="switch" id="pointer">
+        <p id="gesture">按住鼠标左键或用手指长按，松开恢复 1×。</p>
+        <label class="line" for="pointerDelay">画面长按时长<select id="pointerDelay"></select></label>
+      </section>
+      <section>
+        <div class="row">
+          <label for="key1">主按键</label>
+          <select id="key1" aria-label="主按键"></select>
+          <select id="speed1" aria-label="主按键与画面长按倍速"></select>
+        </div>
+        <div class="row">
+          <label for="key2">第二按键</label>
+          <select id="key2" aria-label="第二按键"></select>
+          <select id="speed2" aria-label="第二按键倍速"></select>
+        </div>
+        <label class="line" for="delay">键盘长按时长<select id="delay"></select></label>
+        <p id="warning" hidden>这个键也用于 B 站或 ACG 助手，启用后会优先触发长按倍速。</p>
+      </section>
+      <label class="line" for="hint">在画面上显示倍速提示<input id="hint" type="checkbox" role="switch"></label>
+    </fieldset>
+  </main>
+  <footer>
+    <span id="status" role="status">松开恢复 1× · 滚动弹幕同步</span>
+    <button id="reset" type="button">恢复默认</button>
+  </footer>
+</body>
+</html>

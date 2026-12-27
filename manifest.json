@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "BiliHold · B 站长按倍速",
+  "version": "1.0.0",
+  "description": "在 B 站长按视频画面或快捷键，临时加速视频和滚动弹幕，松开立即恢复 1×。支持鼠标、触屏和键盘。",
+  "minimum_chrome_version": "111",
+  "permissions": ["storage"],
+  "icons": { "16": "icon16.png", "32": "icon32.png", "48": "icon48.png", "128": "icon128.png" },
+  "action": { "default_title": "BiliHold · 长按倍速设置", "default_popup": "popup.html" },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.bilibili.com/video/*",
+        "https://www.bilibili.com/bangumi/play/*",
+        "https://www.bilibili.com/list/*",
+        "https://www.bilibili.com/medialist/play/*",
+        "https://www.bilibili.com/watchlater/*",
+        "https://www.bilibili.com/cheese/play/*",
+        "https://www.bilibili.com/festival/*",
+        "https://www.bilibili.com/blackboard/newplayer.html*",
+        "https://player.bilibili.com/player.html*"
+      ],
+      "js": ["player.js"],
+      "all_frames": true,
+      "world": "MAIN",
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://www.bilibili.com/video/*",
+        "https://www.bilibili.com/bangumi/play/*",
+        "https://www.bilibili.com/list/*",
+        "https://www.bilibili.com/medialist/play/*",
+        "https://www.bilibili.com/watchlater/*",
+        "https://www.bilibili.com/cheese/play/*",
+        "https://www.bilibili.com/festival/*",
+        "https://www.bilibili.com/blackboard/newplayer.html*",
+        "https://player.bilibili.com/player.html*"
+      ],
+      "js": ["settings.js", "keys.js"],
+      "all_frames": true,
+      "run_at": "document_start"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+:root{
+  color-scheme:light dark;
+  --paper:light-dark(#fff,#161f2b);
+  --ink:light-dark(#152439,#f3f7fc);
+  --muted:light-dark(#5b697f,#b3bfd2);
+  --line:light-dark(#e4eaf0,#324050);
+  --tint:light-dark(#f3f7fa,#202e3d);
+  --action:light-dark(#007898,#64d5f1);
+  font:14px/1.5 "Segoe UI","Microsoft YaHei UI",system-ui,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+}
+*{box-sizing:border-box}
+body{width:324px;padding:0;margin:0}
+header,footer,.line{display:flex;align-items:center;justify-content:space-between}
+header{padding:17px 19px;gap:11px;background:var(--tint)}
+header div{margin-right:auto;line-height:1.12}
+b{font-size:11px;letter-spacing:.6px;color:var(--action)}
+h1{font-size:18px;margin:3px 0 0;letter-spacing:.4px}
+main{padding:16px 19px 17px}
+fieldset{margin:0;border:0;padding:0;min-width:0}
+fieldset:disabled{opacity:.56}
+section{margin-bottom:16px;border-bottom:1px solid var(--line);padding-bottom:15px}
+section>input{float:right}
+input{appearance:none;width:36px;height:21px;border-radius:20px;background:light-dark(#8391a4,#556374);cursor:pointer;margin:0;padding:3px;vertical-align:middle}
+input:after{content:"";display:block;border-radius:50%;height:15px;width:15px;background:#fff}
+input:checked{background:#0089b0}
+input:checked:after{margin-left:auto}
+label{font-weight:550;cursor:pointer}
+p{margin:7px 0 12px;color:var(--muted);font-size:12px;line-height:1.65}
+.line{gap:8px}
+.row{display:grid;grid-template-columns:1fr 82px 89px;gap:10px;align-items:center;margin-bottom:12px}
+select{height:34px;font-family:inherit;font-size:14px;font-weight:600;text-align:center;padding:2px 7px;cursor:pointer;border:1px solid var(--line);background:var(--tint);color:var(--ink);border-radius:8px}
+select[id^=speed]{color:var(--action)}
+section .line{font-size:13px;color:var(--muted);font-weight:400}
+section .line select{min-width:89px;font-size:13px;font-weight:500}
+select:disabled{opacity:.48;cursor:default}
+footer{background:var(--tint);padding:12px 19px;font-size:12px;color:var(--muted)}
+button{background:none;border:0;padding:2px 0;cursor:pointer;color:var(--action);font-size:12px;font-family:inherit}
+button:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--action);outline-offset:2px}
+#warning{margin-bottom:0;color:light-dark(#9d5800,#ffc377)}
